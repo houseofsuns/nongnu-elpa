@@ -12,7 +12,7 @@ inherit g-sorcery gs-elpa
 
 DESCRIPTION="Emacs frontend for Hermes Agent"
 
-HOMEPAGE="https://git.thanosapollo.org/emacs-hermes"
+HOMEPAGE="https://github.com/yurii-tov/emacs-hermes"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
 
 SLOT="0"
